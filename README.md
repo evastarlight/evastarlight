@@ -4,41 +4,23 @@
   </a>
 </p> -->
 
-# 👋 Hiya, I’m Eva
+# 👋 Hiya, I'm Eva
 
-I’m an **18-year-old full-stack software engineer** who loves building clean, reliable systems and admiring the little details.  
+I'm an **18-year-old full-stack software engineer**. I build clean, reliable systems that *just feel right*.
 
-> *“Build fast, break nothing & Obsess over every detail”*
+Projects, blogs, and experiments are also posted at **[eva.pink](https://eva.pink)**.
 
-Most of what I do projects, write-ups, experiments - lives here → **[eva.pink](https://eva.pink)** 
+### What I'm working on
 
+- **[VERT.sh](https://vert.sh)** - Privacy-first, open-source file converter
+  - [Featured on Hacker News](https://news.ycombinator.com/item?id=43663865) · [XDA Developers](https://www.xda-developers.com/started-converting-all-my-files-with-open-source-tool/) · [@GitHub on Twitter](https://x.com/github/status/1993662391276441681) and more
+- **[fixSpotify](https://fixspotify.com)** - Fixes broken Spotify embeds on Discord and opens songs on whatever platform you pick.
 
-### What I'm working on!
-- [VERT.sh](https://vert.sh) - Privacy-first, open-source file converter  
-  - [Featured on Hacker News](https://news.ycombinator.com/item?id=43663865) · [XDA Developers](https://www.xda-developers.com/started-converting-all-my-files-with-open-source-tool/) · [@GitHub on Twitter](https://x.com/github/status/1993662391276441681) and more!
-- **bloom** - Rust-based file server with ShareX support *(soon tm)* 
+### What I build with
 
-More projects and context on my site.
-
- 
-
-### 🛠️ What I build with
 TypeScript · Rust · React · Svelte · Astro · Docker · Kubernetes · Nix · PostgreSQL · Figma
 
 
- 
-
-### About me (non-code)
-- 18 and happily obsessed with building things & photography
-- I have two **ferrets** (named Lily and Smore)  
-- I care deeply about simplicity, UX, and making things that *just feel right*  
-
-
-
-If it’s not here, it’s probably on **[eva.pink](https://eva.pink)** 
-
- 
-
 <div align="center">
-  <img src="https://count.getloli.com/@:evastarlight?theme=original-new&padding=1&scale=1&align=top&pixelated=1&darkmode=auto"  />
+  <img src="https://count.getloli.com/@:evastarlight?theme=original-new&padding=1&scale=1&align=top&pixelated=1&darkmode=auto" alt="profile views" />
 </div>
