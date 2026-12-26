@@ -6,7 +6,7 @@
 
 # hiya, i'm eva 👋
 
-im a 18 year old software engineer and i mostly design interfaces these days. i like making things that are fast, simple and *feel* nice to use.
+im a 19 year old software engineer and i mostly design interfaces these days. i like making things that are fast, simple and *feel* nice to use.
 
 you can check out my personal site here @ **[eva.pink](https://eva.pink)** 💜
 
